@@ -6,14 +6,14 @@ This application needs Python. Please install Python from [Python Official Page]
 
 # Installation of Necessary Packages
 
-Python Installer installs most of necessary packages, but TitrationPlotter needs two more packages: [NumPy](https://pypi.org/project/numpy) and [SciPy](https://pypi.org/project/scipy). These can be installed by executing the following command.
+Python Installer installs most of necessary packages, but TitrationPlotter needs two more packages: [NumPy](https://pypi.org/project/numpy), [SciPy](https://pypi.org/project/scipy) and [Matplotlib](https://pypi.org/project/matplotlib/). These can be installed by executing the following command.
 
 ```
-$ pip install numpy scipy
+$ pip install numpy scipy matplotlib
 ```
 
 for Mac. For Windows,
 
 ```
-py -m pip install numpy scipy
+py -m pip install numpy scipy matplotlib
 ```
